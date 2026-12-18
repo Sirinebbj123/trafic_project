@@ -1,0 +1,85 @@
+{
+  "resultats": [
+    {
+      "scenario": "sans_lags",
+      "modele": "Baseline_heure_jour",
+      "rmse": 482.3256,
+      "mae": 275.9489,
+      "r2": 0.9405
+    },
+    {
+      "scenario": "avec_lags",
+      "modele": "Baseline_heure_jour",
+      "rmse": 483.1077,
+      "mae": 276.824,
+      "r2": 0.94
+    },
+    {
+      "scenario": "sans_lags",
+      "modele": "LinearRegression",
+      "rmse": 733.9816,
+      "mae": 571.4778,
+      "r2": 0.8623,
+      "temps_entrainement_s": 7.1
+    },
+    {
+      "scenario": "sans_lags",
+      "modele": "RandomForest",
+      "rmse": 394.8658,
+      "mae": 236.6949,
+      "r2": 0.9602,
+      "temps_entrainement_s": 60.9
+    },
+    {
+      "scenario": "sans_lags",
+      "modele": "GBT",
+      "rmse": 394.5431,
+      "mae": 239.7786,
+      "r2": 0.9602,
+      "temps_entrainement_s": 57.6
+    },
+    {
+      "scenario": "avec_lags",
+      "modele": "LinearRegression",
+      "rmse": 455.1573,
+      "mae": 308.6913,
+      "r2": 0.9468,
+      "temps_entrainement_s": 2.9
+    },
+    {
+      "scenario": "avec_lags",
+      "modele": "RandomForest",
+      "rmse": 243.8152,
+      "mae": 156.7698,
+      "r2": 0.9847,
+      "temps_entrainement_s": 50.4
+    },
+    {
+      "scenario": "avec_lags",
+      "modele": "GBT",
+      "rmse": 252.8822,
+      "mae": 163.8915,
+      "r2": 0.9836,
+      "temps_entrainement_s": 52.4
+    }
+  ],
+  "meilleur": {
+    "sans_lags": {
+      "scenario": "sans_lags",
+      "modele": "GBT",
+      "rmse": 394.5431,
+      "mae": 239.7786,
+      "r2": 0.9602,
+      "temps_entrainement_s": 57.6
+    },
+    "avec_lags": {
+      "scenario": "avec_lags",
+      "modele": "RandomForest",
+      "rmse": 243.8152,
+      "mae": 156.7698,
+      "r2": 0.9847,
+      "temps_entrainement_s": 50.4
+    }
+  },
+  "split_date": "2017-07-01"
+}

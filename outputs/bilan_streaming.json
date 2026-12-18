@@ -1,0 +1,9 @@
+{
+  "heures_traitees": 714,
+  "debut": "2017-06-30 13:00:00",
+  "fin": "2017-07-30 12:00:00",
+  "mae_volume": 266.6,
+  "rmse_volume": 390.3,
+  "exactitude_niveau": 0.9272,
+  "nb_alertes": 134
+}

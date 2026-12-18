@@ -1,0 +1,21 @@
+{
+  "n_observations": 48204,
+  "heures_uniques": 40575,
+  "doublons_horodatage": 7629,
+  "debut": "2012-10-01 22:00:00",
+  "fin": "2018-09-30 12:00:00",
+  "heures_manquantes": 11976,
+  "temp_zero_kelvin": 10,
+  "pluie_aberrante": 1,
+  "volume_moyen": 3259.8,
+  "volume_ecart_type": 1986.9,
+  "volume_min": 0,
+  "volume_max": 7280,
+  "correlations": {
+    "temp": 0.1323,
+    "rain_1h": 0.0047,
+    "snow_1h": 0.0007,
+    "clouds_all": 0.0668,
+    "hour": 0.3523
+  }
+}

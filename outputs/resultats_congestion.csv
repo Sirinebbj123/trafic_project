@@ -1,0 +1,5 @@
+approche,accuracy,f1,weightedPrecision,weightedRecall,rappel_congestion
+RF classification (sans_lags),0.9054,0.9052,0.9051,0.9054,0.8552
+RF classification (avec_lags),0.9385,0.9385,0.9386,0.9385,0.9195
+Regression + seuils (sans_lags),0.9047,0.9043,0.9044,0.9047,0.8751
+Regression + seuils (avec_lags),0.9406,0.9406,0.9406,0.9406,0.9209

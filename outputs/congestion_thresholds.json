@@ -1,0 +1,10 @@
+{
+  "seuil_dense": 2735.0,
+  "seuil_congestion": 5198.0,
+  "methode": "quantiles 40% et 80% du volume (periode train)",
+  "labels": [
+    "Fluide",
+    "Dense",
+    "Congestionné"
+  ]
+}

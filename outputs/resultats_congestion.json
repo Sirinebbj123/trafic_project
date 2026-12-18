@@ -1,0 +1,108 @@
+{
+  "seuils": {
+    "seuil_dense": 2735.0,
+    "seuil_congestion": 5198.0,
+    "methode": "quantiles 40% et 80% du volume (periode train)",
+    "labels": [
+      "Fluide",
+      "Dense",
+      "Congestionné"
+    ]
+  },
+  "classification": [
+    {
+      "approche": "RF classification (sans_lags)",
+      "accuracy": 0.9054,
+      "f1": 0.9052,
+      "weightedPrecision": 0.9051,
+      "weightedRecall": 0.9054,
+      "rappel_congestion": 0.8552
+    },
+    {
+      "approche": "RF classification (avec_lags)",
+      "accuracy": 0.9385,
+      "f1": 0.9385,
+      "weightedPrecision": 0.9386,
+      "weightedRecall": 0.9385,
+      "rappel_congestion": 0.9195
+    },
+    {
+      "approche": "Regression + seuils (sans_lags)",
+      "accuracy": 0.9047,
+      "f1": 0.9043,
+      "weightedPrecision": 0.9044,
+      "weightedRecall": 0.9047,
+      "rappel_congestion": 0.8751
+    },
+    {
+      "approche": "Regression + seuils (avec_lags)",
+      "accuracy": 0.9406,
+      "f1": 0.9406,
+      "weightedPrecision": 0.9406,
+      "weightedRecall": 0.9406,
+      "rappel_congestion": 0.9209
+    }
+  ],
+  "kmeans_silhouette": {
+    "3": 0.4895,
+    "4": 0.4477,
+    "5": 0.5223,
+    "6": 0.4757
+  },
+  "kmeans_k_retenu": 5,
+  "kmeans_clusters": [
+    {
+      "prediction": 3,
+      "n_heures": 2250,
+      "volume_moyen": 957.0,
+      "heure_moyenne": 5.2,
+      "part_weekend": 0.0
+    },
+    {
+      "prediction": 4,
+      "n_heures": 1755,
+      "volume_moyen": 1576.0,
+      "heure_moyenne": 8.3,
+      "part_weekend": 1.0
+    },
+    {
+      "prediction": 0,
+      "n_heures": 1998,
+      "volume_moyen": 3158.0,
+      "heure_moyenne": 20.0,
+      "part_weekend": 0.16
+    },
+    {
+      "prediction": 2,
+      "n_heures": 2681,
+      "volume_moyen": 5114.0,
+      "heure_moyenne": 14.7,
+      "part_weekend": 0.4
+    },
+    {
+      "prediction": 1,
+      "n_heures": 2246,
+      "volume_moyen": 5167.0,
+      "heure_moyenne": 9.0,
+      "part_weekend": 0.0
+    }
+  ],
+  "anomalies": [
+    {
+      "type_anomalie": "Chute inhabituelle",
+      "count": 113
+    },
+    {
+      "type_anomalie": "Pic inhabituel",
+      "count": 33
+    },
+    {
+      "type_anomalie": "Normal",
+      "count": 10449
+    },
+    {
+      "type_anomalie": "Jour férié (explicable)",
+      "count": 335
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+scenario,modele,rmse,mae,r2,temps_entrainement_s
+sans_lags,Baseline_heure_jour,482.3256,275.9489,0.9405,
+avec_lags,Baseline_heure_jour,483.1077,276.824,0.94,
+sans_lags,LinearRegression,733.9816,571.4778,0.8623,7.1
+sans_lags,RandomForest,394.8658,236.6949,0.9602,60.9
+sans_lags,GBT,394.5431,239.7786,0.9602,57.6
+avec_lags,LinearRegression,455.1573,308.6913,0.9468,2.9
+avec_lags,RandomForest,243.8152,156.7698,0.9847,50.4
+avec_lags,GBT,252.8822,163.8915,0.9836,52.4

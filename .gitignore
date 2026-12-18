@@ -1,0 +1,17 @@
+# Environnement Python
+venv/
+__pycache__/
+*.pyc
+
+# Données (à télécharger depuis UCI, voir README)
+data/*.csv
+data/processed/
+
+# Fichiers générés par les scripts
+models/
+stream/
+
+# Divers
+.vscode/
+*.log
+log_*.txt
